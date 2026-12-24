@@ -1,0 +1,20 @@
+{
+  "name": "adbtvremote",
+  "package": "adbtvremote",
+  "version": "1.0.0",
+  "title": "مكتبة adbtvremote للغة APL",
+  "description": "مكتبة adbtvremote للغة APL. كلمات عربية للغة APL تلف حزمة adbtvremote.",
+  "entry": "adbtvremote_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adbtvremote"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adbtvremote"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adbtvremote"
+}
